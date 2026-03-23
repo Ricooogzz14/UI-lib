@@ -1,4 +1,4 @@
-local Library = loadstring(game:HttpGet("your-url"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Ricooogzz14/Diamond-UI/refs/heads/main/script.lua"))()
 
 --/ SET THEME
 Library:SetTheme({
